@@ -1,0 +1,7 @@
+.footer {
+  background-color: var(--footer-color);
+}
+.footer p {
+  font-size: 12px;
+  margin-bottom: 0;
+}

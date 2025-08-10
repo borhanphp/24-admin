@@ -1,0 +1,27 @@
+@import url(./variable.css);
+
+/* common components */
+@import url(./Header.css);
+@import url(./Common/input.css);
+@import url(./Common/button.css);
+@import url(./Common/heading.css);
+@import url(./Common/link.css);
+@import url(./Common/table.css);
+@import url(./Common/topBarLoader.css);
+@import url(./Common/label.css);
+
+@import url(./pakage.css);
+@import url(./Footer.css);
+@import url(./Common/adminHeader.css);
+@import url(./Common/SubNav.css);
+@import url(./profilePage.css);
+/* Invoice */
+
+@import url(./Invoice/invoice.css);
+@import url(./OrderMassege/ordermassege.css);
+/* dashboard */
+@import url(./dashboard/dashbord.css);
+
+/* page */
+
+@import url(./Page/profile.css);

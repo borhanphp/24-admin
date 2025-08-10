@@ -1,0 +1,85 @@
+@import url(./import.css);
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif !important;
+  overflow-x: hidden;
+  background-color: #ecf6ff9f !important;
+}
+
+.cursor {
+  cursor: pointer;
+}
+.user-select-none {
+  user-select: none;
+  pointer-events: none;
+}
+.color-brand {
+  color: var(--text-brand-color) !important;
+}
+.navbar-nav {
+  width: 100%; /* Ensure the ul takes full width */
+  padding: 0; /* Remove any padding */
+}
+
+hr {
+  width: 100%;
+  border: 1px solid #7c7c7c; /* Customize the border color */
+  margin: 0; /* Remove any margin */
+  border-top: 1px solid #575757; /* Ensure the line is visible */
+}
+.f-11 {
+  font-size: 11px;
+}
+.f-12 {
+  font-size: 12px;
+}
+.f-13 {
+  font-size: 13px;
+}
+.f-14 {
+  font-size: 14px;
+}
+.f-15 {
+  font-size: 15px;
+}
+.f-16 {
+  font-size: 16px;
+}
+.f-17 {
+  font-size: 17px;
+}
+.f-18 {
+  font-size: 18px;
+}
+.f-19 {
+  font-size: 19px;
+}
+.f-20 {
+  font-size: 20px;
+}
+.no-wrap {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.active-icon {
+  color: var(--text-brand-color) !important;
+  font-size: 20px;
+}
+.active-site-nav {
+  background-color: #1391ff15 !important;
+}
+.border-brand {
+  border: 1px solid var(--brand-color) !important;
+}
+.border-brand-bottom {
+  border-bottom: 1px solid var(--brand-color) !important;
+}
+.text-brand {
+  color: var(--brand-color) !important;
+}

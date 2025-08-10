@@ -1,0 +1,17 @@
+a.subNav {
+  font-size: 12px;
+  border-left: 4px solid var(--secound-color);
+  border-right: 1px solid var(--brand-color);
+  border-top: 1px solid var(--brand-color);
+  border-bottom: 1px solid var(--brand-color);
+  padding: 3px 10px;
+}
+
+a.subNav span {
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+a.subNav:hover {
+  border-left: 4px solid var(--brand-color);
+}

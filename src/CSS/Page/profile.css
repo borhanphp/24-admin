@@ -1,0 +1,9 @@
+/* Hide the button by default */
+.profile-action-btn button {
+  display: none !important;
+}
+
+/* Show the button when the parent .Tab container is hovered */
+.shadow-sm:hover .profile-action-btn button {
+  display: block !important;
+}

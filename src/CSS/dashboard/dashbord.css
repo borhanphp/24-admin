@@ -1,0 +1,11 @@
+.btn-dashborad {
+  background-color: #a9d7ff;
+}
+.btn-dashborad:hover {
+  background-color: var(--secound-color);
+  color: #fff;
+}
+.btn-active {
+  background-color: var(--secound-color);
+  color: #fff;
+}

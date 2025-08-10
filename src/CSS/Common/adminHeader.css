@@ -1,0 +1,84 @@
+.profile img {
+  width: 40px;
+  border-radius: 50%;
+}
+.admin-logo img {
+  max-width: 200px !important;
+}
+.active-admin-nav {
+  border-bottom: 3px solid var(--secound-color) !important;
+}
+.mobile-open-nav {
+  color: var(--secound-color);
+}
+.mobile-nav-view {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -350px; /* Start off-screen */
+  width: 350px;
+  background-color: white;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  transition: left 0.3s ease; /* Smooth slide-in effect */
+  z-index: 99999999;
+  position: fixed;
+}
+.mobile-nav-view.active {
+  left: 0; /* Slide into view */
+}
+.overlay-mobile {
+  background-color: rgba(19, 145, 255, 0.3);
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  opacity: 0; /* Initially hidden */
+  visibility: hidden; /* Hide the element */
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  z-index: 99999999;
+  position: fixed;
+}
+.overlay-mobile.active {
+  opacity: 1; /* Make it visible */
+  visibility: visible; /* Ensure it is interactive */
+}
+.nav-text-size,
+.nav-text-size li a span {
+  font-size: 13px !important;
+}
+.nav-text-size span {
+  font-size: 16px;
+}
+.subnav-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  white-space: nowrap;
+}
+.subnav-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+.subnav-scroll-container .subNav {
+  margin-right: 15px;
+}
+
+.sub-mega-nav-point {
+  position: relative;
+}
+.sub-mega-nav {
+  position: absolute;
+  right: 20px;
+  top: 55px;
+  width: 200px;
+  transition: 0.3s;
+}
+.sub-mega-nav span {
+  color: var(--brand-color);
+}
+
+@media only screen and (max-width: 996px) {
+  .lg-nav {
+    display: none;
+  }
+}

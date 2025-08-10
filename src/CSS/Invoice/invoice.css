@@ -1,0 +1,40 @@
+.invoice-body p {
+  margin-bottom: 0;
+}
+.invoice-body .invoice-number {
+  font-size: 18px;
+  font-weight: bold;
+  color: #646464;
+}
+.invoice-body .invoice-number span {
+  font-size: 30px;
+  color: #313131;
+}
+.invoice-date {
+  font-size: 13px;
+}
+.invoice-date span {
+  color: #ff5e00;
+  margin-left: 10px;
+  font-weight: bold;
+}
+.invoice-right {
+  font-size: 14px;
+}
+.invoice-right span {
+  font-size: 25px;
+  color: #157e00;
+}
+.invoice-inner-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+  text-decoration: underline;
+  padding-bottom: 5px;
+}
+.invoice-note {
+  font-size: 14px;
+  background-color: #fff;
+  margin-top: 10px;
+  border-radius: 10px;
+  padding: 10px;
+}

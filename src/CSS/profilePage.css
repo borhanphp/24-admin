@@ -1,0 +1,29 @@
+.profile-view img {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+.profile-title p:nth-of-type(1) {
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--text-brand-color);
+}
+.profile-title p:nth-of-type(2) {
+  font-weight: 400;
+  font-size: 14px;
+}
+.company-title p {
+  font-size: 13px;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #a3a3a3;
+}
+.joint {
+  font-size: 13px;
+  color: #a3a3a3;
+}
+.joint span {
+  font-size: 13px;
+  color: #464646;
+  font-weight: 600;
+}

@@ -1,0 +1,66 @@
+.input-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.icon {
+  position: absolute;
+  left: 8px;
+  top: 77%;
+  transform: translateY(-50%);
+  color: var(--brand-color);
+  pointer-events: none;
+  font-size: 18px;
+}
+.warning {
+  font-size: 13px;
+  margin: 0;
+  padding: 0;
+  color: rgb(255, 51, 0);
+}
+
+.form-control-with-icon {
+  border: none !important;
+  border-bottom: 1px solid var(--brand-color) !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  padding-left: 30px;
+  padding: 4px 0;
+}
+
+.form-control-with-icon:focus + .icon,
+.form-control-with-icon:not(:placeholder-shown) + .icon {
+  display: none;
+}
+
+.form-control-with-icon:focus {
+  border: none !important;
+  border-bottom: 1px solid var(--brand-color) !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding-left: 35px !important;
+  color: #313131 !important;
+  font-weight: 300;
+}
+.form-control-with-icon:focus::placeholder {
+  padding-left: 0;
+  color: var(--brand-color) !important;
+  font-size: 13px !important;
+}
+.form-control-with-icon {
+  padding-left: 35px !important;
+  font-weight: 300 !important;
+}
+.form-control-with-icon::placeholder {
+  color: var(--brand-color) !important;
+  font-weight: 200;
+  font-size: 13px !important;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 100, "GRAD" -25, "opsz" 48;
+}
+.input-label {
+  font-size: 13px;
+  color: var(--brand-color);
+}
